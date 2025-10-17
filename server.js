@@ -12,6 +12,12 @@ app.get('/health', (req, res) => {
   res.json({ status: 'ok', timestamp: new Date().toISOString() });
 });
 
+// Endpoint para review
+app.get('/test-review', (req, res) => {
+  res.type('text').send('Servidor activo desde Review App ✅ (ambiente efímero).');
+});
+
+
 app.listen(PORT, () => {
   console.log(`Servidor escuchando en puerto ${PORT}`);
 });
