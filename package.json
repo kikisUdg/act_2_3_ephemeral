@@ -1,0 +1,15 @@
+{
+  "name": "act_2_3_ephemeral",
+  "version": "1.0.0",
+  "description": "App Node.js para ambientes ef\u00edmeros en Heroku (IH730 Act 2.3)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
